@@ -63,3 +63,116 @@ Cost-volume-profit analysis examines how changes in activity, costs, and sales a
 * **Account analysis:** At the end of a quarter, an accountant reviews a supermarket's general-ledger expenses and classifies each cost according to how it behaves. Shop rent and managers' salaries may be treated as fixed, while shopping bags and card-processing fees may vary with sales. Electricity may be a mixed cost, with a fixed base load and a variable portion related to activity.
 
 * **Engineering analysis:** Before launching a new line of solar-powered street lamps, a manufacturer with no relevant cost history can use engineering analysis. Engineers examine the bill of materials, measure the aluminium casing and components required, time technicians assembling test units, and measure the energy used by production equipment. These observations help estimate a standard cost per lamp.
+
+# ADVANTAGES OF MARGINAL COSTING 
+
+* Simplicity and Clarity: Avoids arbitrary apportionment and absorption of fixed overheads, making cost statements easier to understand. *EXAMPLE* A small beverage bottling plant produces fruit juice and mineral water on the same bottling line.Instead of arguing over arbitrary formulas to split factory rent, security, and supervisor salaries between the two drinks before knowing sales volume, management tracks direct ingredients, bottles, labels, and line power as variable costs, and treats factory overhead as a single period cost. Everyone in operations and finance sees clearly what each extra bottle actually costs to run.
+
+* Better short-term decision-making: Directly supports decisions on special pricing, make-or-buy choices, product mix, and whether to accept or reject orders below full cost. *EXAMPLE* A custom furniture workshop has unused workshop capacity during a slow month and receives a bulk order from a local hotel for 40 dining tables at ksh 6,500 each, while its full absorption cost per table is kshs 7,800 (which includes kshs 2,000 of allocated fixed workshop rent/depreciation). If timber, hardware, finishes and piece-rate labor (variable costs) total kshs 4,800_.Since fixed costs are already incurred and capacity is idle, accepting the order adds kshs 6,800 toward coverng fixed costs or boosting profit.
+
+* Prevents profit manipulation: Because fixed costs are treated as period expenses rather than carried in closing stock, profits are not artificially inflated by building up inventory. *EXAMPLE* A garment manufacturer makes 10,000 school uniform in a quarter, but only sells 6,000 and leaves 4,000 in closing inventory.Under absorption costing, 40% of the quarter's fixed factory overheads stay locked inside unsold stock on the balance sheet, making quarterly profit look higher even though cash hasnt come in from those unsold uniforms. Under marginal costing, all fixed factory overheads are expensed in the period incurred, preventing managers from boosting reported profit simply by overproducing into stock.
+
+* Supports cost-volume-profit (CVP) and break-even analysis: Provides contributtion margin figures needed to compute break-even points, margin of safety, and target profit volumes. *EXAMPLES* A gym or fitness studio charges members kshs 4,000 per month, with variable costs (such as towel services, water, and workout app access) of ksh 600 per member-giving a contribution margin of kshs 3,400 per member. If monthly fixed costs (rent, equipment loans, and base staff salaries) are kshs 170,000, managements immediately knows it needs 170,000/3,400 = 50 active members just to break even, and can easily calculate how many extra members are needed to hit a target profit or how a membership discount affects break-even volume.
+
+* Improves cost control: Separates controllable variable costs per unit from ralatively fixed period costs, aiding responsibility accounting. *EXAMPLE* In a multi-branch retail chain, a branch manager cannot control head-office rent or central warehouse leases(fixed/period costs),but can directly control packaging supplies, local delivery fuel, and overtime hours (variable costs). marginal costing separates those variable per-unit/per costs from fixed costs so branch managers are evaluated and held accoutable for the costs they actually influence.
+
+# BREAK-EVEN CHART AND BASIC ASSUMPTIONS OF CVP ANALYSIS
+
+Definition of a break-even chart: A graphical representation showing the relationship between sales revenue, total costs (fixed and variable), and volume of output/sales, highlighting the break-even point where total revenue equals total cost(zero profit or loss).
+
+# BASIC ASSUMPTIONS OF CVP ANALYSIS:
+
+* Linearity: Total costs and total sales revenue behave linearly with respect to output volume within the relevant range.
+
+* Constant unit prices and variable costs: Selling price per unit and variable cost per unit remain constant regardless of volume.
+
+* Fixed costs remain fixed: Total fixed xost do not change across the relevant operating range.
+
+* Production equals sales: All unit produced are sold (no significant inventory changes).
+
+* Single product or constant sales mix: Applies to a single product or assumes a constant proportion of sales across multiple products.
+
+* Stable operating conditions:Productivity, technology, and efficiency remain unchanged during the period analyzed.
+
+# DIFFERENCES BETWEEN COST ACCOUNTING AND FINANCIAL ACCOUNTING AND USEFULNESS TO MANAGEMENT
+
+* The primary purpose of cost accounting is to cost control, pricing, and internal decision-making.*WHEREAS* financial accounting is to report overall financial position and performance to exteRnal stakeholders. *USEFULNESS TO MANAGEMENT* Helps managers set profitable prices, cut waste, and evaluate operations rather than relying only on year-end summaries.
+
+* The target users of cost accounting is the internal management *WHEREAS* Financial accounting is the external parties (shareholders. tax authorities, lenders, regulators) *USEFULNESS TO MANAGEMENT* Separates operational control data from statutory reporting so internal decisions are not distorted by external reporting rules.
+
+* The time horizon and frequency of cost accounting is that it is frequent, ongoing, and forward-looking(daily,weekly,monthly,budgets) *WHEREAS* Financial accounting is Periodic and historical (usually quarterly or annually) *USEFULNESS TO MANAGEMENT* Enables timely corrective action during operations instead of waiting until financial statements are published.
+
+* The level of detail in cost accounting is granular-by product, department,job,process, or activity *WHEREAS* Financial accounting it is aggregate- for the organization as a whole *USEFULNESS TO MANAGEMENT* It pinpoints specific profitable or loss-making products,processes, or cost centers.
+
+* The standard and format of cost accounting is flexible; tailored to management needs(marginal, standard, process costing) *WHEREAS* Financial accounting is governed by accounting standards (e.g IFRS/GAAP) and statutory rules. *USEFULNESS TO MANAGEMENT* Allows managers to model "what if" scenarios( e.g variable vs. fixed cost behavior) that strict GAAP/IFRS formats do not show.
+
+# FIVE INVENTORY CONTROL MEASURES 
+
+* Economic order Quantity (EOQ): Orders the optimal batch size that minimizes the comined total of ordering and holding/carrying costs.
+
+* Reorder Level (ROL) and safety stock: Triggers replenishment before stock runs out while maintaining a buffer against supplier delays or demand spikes.
+
+* ABC Analysis: Classifies items by value/usage (A = High value/tight control, B = Moderate, C = Low  value/simpler control) so management focuses effort where cost impact is highest.
+
+* Just-in-time(JIT)/ Kanban replenishment:Coordinates deliveries closely with production schedules to reduce storage space, obsolescence, and tied-ip capital.
+
+* Perpetual inventory and Regular cycle counts: Tracks stock balances continuously and conducts periodic physical counts to catch descrepancies, theft, or damage early.
+
+# FIVE WAYS BUGGETING ASSISTS MANAGEMENT DECISIONS
+
+* Resources allocation: Direct limited funds, labor, and materials toward high-priority projects and revenue-generating activities.
+
+* Profit and cash-planning: Forecasts cash inflows and outflows to prevent liquidity crunches and plan borrowing or surplus investments.
+
+* Cost cotrol and variance analysis: Compares actual performance againts budgeted targets to spot unfavorable variance and investigate root causes.
+
+* Performance evaluation: Provides clear financial and operartional benchmarks for appraising managers and departments.
+
+* Coordination and communication : Aligns sales, production, procurement, and finance around shared targets and timelines.
+
+# MAIN FUNCTIONS OF CASH BUDGEST AND FACTORS AFFECTING THEM 
+
+* MAIN FUNCTIONS:
+
+---Projects expected cash receipts and disbursements over a planning period.
+
+---Identifies potential cash surpluses ( for short-term investment) or cash deficits (requiring overdrafts or loans) in advance.
+
+---Helps ensure sufficient liqudity to pay suppliers, wages, taxes, and debt obligations on time.
+
+---Supports working capital management across credit sales, inventory, and payables.
+
+# FACTORS THAT CAN AFFECTS A CASH BUDGET;
+
+* Sales volatility and seasonality: Drops in sales or seasonal peaks directly alter cash collections.
+
+* Credit terms and collection effieciency: Changes in customer payment behavior, discounts, or bad debts shift cash inflows.
+
+* Supplier payment terms and unexpected expenses: Changes in credit limits, urgent repairs, or unbudgeted capital outlays speed up cash outflows.
+
+* Macroeconomic factors: Interest rate changes, inflation, or exchange rate movements affect borrowing costs and input prices.
+
+* Forecasting errors: Overly optimistic revenue or underestimated csot projections distort projected cash balances.
+
+# BRIEF EXPLANATION OF COST ESTIMATION METHODS
+
+* Account analysis: Reviews general ledger cost accounts and clasifies each account-or portion of an account- as fixed, variable, or semi-variable based on managerial judgment and experience.
+
+* Engineering analysis: Estimates cost by physically examining operations, work standards, material requirments, machines times, labor steps (often used for new products or processes without historical data).
+
+* High-low method: Estimtes variable cost per unit using only the highest and lowest sctivity levels from hsitorical data:
+
+* Variable cost per unit = Cost at highest activity- cost at lowets activity /highest activity - lowest activity 
+and the solves for fxed cost at either point.
+
+* Regression analysis: Uses statistical least-squares regression across all dat points to fit a line (($\hat{y} = a + bx$) that minimizes squared errors, providing a more reliable estimate of fixed and variable cost components than the high-low method.
+
+
+
+
+
+
+
+
+
+
